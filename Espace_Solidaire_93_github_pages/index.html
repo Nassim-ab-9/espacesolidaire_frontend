@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Accueil - Espace Solidaire 93</title>
+    <meta name="description" content="Espace Solidaire 93 : association de quartier à Saint-Denis (quartier Allende). Activités, évènements, galeries photos.">
+    <link rel="icon" href="assets/img/logo/logo-carre.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@400;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/@tabler/icons-webfont@3.19.0/dist/tabler-icons.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body class="page-accueil">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+    <div class="header-inner">
+        <a class="brand" href="index.html" aria-label="Espace Solidaire 93 - accueil">
+            <img src="assets/img/logo/logo-complet.png" alt="Espace Solidaire 93" width="90" height="56">
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"></span></button>
+        <nav class="navbar" aria-label="Navigation principale">
+        <ul class="navbar_liste" id="menu">
+            <li><a href="index.html" aria-current="page"><img class="icone" src="assets/img/menu/accueil.png" alt="" width="26" height="26"><span class="texte">Accueil</span></a></li>
+            <li><a href="activites.html"><img class="icone" src="assets/img/menu/activites.png" alt="" width="26" height="26"><span class="texte">Activités</span></a></li>
+            <li><a href="evenements.html"><img class="icone" src="assets/img/menu/evenements.png" alt="" width="26" height="26"><span class="texte">Évènements</span></a></li>
+            <li><a href="bibliotheques.html"><img class="icone" src="assets/img/menu/bibliotheques.png" alt="" width="26" height="26"><span class="texte">Bibliothèques</span></a></li>
+            <li><a href="nos_partenaires.html"><img class="icone" src="assets/img/menu/partenaires.png" alt="" width="26" height="26"><span class="texte">Nos partenaires</span></a></li>
+        </ul>
+        </nav>
+        <div class="lang-switch notranslate" id="langSwitch" translate="no"></div>
+    </div>
+</header>
+
+<main id="contenu">
+
+    <section class="hero reveal" aria-labelledby="titre-accueil">
+        <img class="hero-img" src="assets/img/banniere/banniere.jpg" alt="" width="1600" height="640" fetchpriority="high">
+        <div class="hero-content">
+            <span class="eyebrow"><i class="ti ti-heart-handshake" aria-hidden="true"></i> Quartier Allende · Saint-Denis</span>
+            <h1 id="titre-accueil">Bienvenue à l'Espace Solidaire 93</h1>
+            <p>Une association laïque et indépendante qui crée du lien, de l'entraide et des projets avec les habitants du quartier, depuis 2011.</p>
+            <div class="hero-actions">
+                <a class="btn btn-light" href="evenements.html"><i class="ti ti-calendar-event" aria-hidden="true"></i> Voir l'agenda</a>
+                <a class="btn btn-outline-light" href="activites.html">Nos activités</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="section" aria-labelledby="titre-prochains">
+        <div class="section-head">
+            <h2 id="titre-prochains">Prochains évènements</h2>
+            <a href="evenements.html">Tout l'agenda <i class="ti ti-arrow-right" aria-hidden="true"></i></a>
+        </div>
+        <ul class="ev-list" id="homeEvents">
+            <li class="skeleton" style="height:84px"></li>
+            <li class="skeleton" style="height:84px"></li>
+        </ul>
+    </section>
+
+    <div class="home-grid">
+        <div class="bento">
+            <article class="card-box b-about reveal">
+                <h2>Qui sommes-nous ?</h2>
+                <p>L'Espace Solidaire est une association dionysienne laïque et indépendante installée dans le quartier Allende depuis fin 2011. Tous les êtres humains naissent libres et égaux en dignité et en droit.</p>
+            </article>
+            <article class="card-box b-obj reveal">
+                <h2>Nos objectifs</h2>
+                <p>Favoriser le lien social, l'inclusion culturelle et la promotion des actions éducatives pour promouvoir la solidarité et la citoyenneté, en mobilisant les habitants autour d'activités, d'échanges, de sorties et de rencontres.</p>
+                <p>Implantée à Saint-Denis depuis l'année 2000, l'association programme ses activités d'abord pour répondre à la demande des habitants, et pour permettre la cohésion sociale, l'épanouissement de chacun et le vivre ensemble. Elle développe des actions de proximité éducatives, sociales, culturelles et artistiques, pour atténuer les tensions liées à la marginalisation et à l'exclusion sociale.</p>
+                <p>Notre objectif majeur : rendre les habitants acteurs d'un réel changement dans le quartier, par leur implication dans différentes responsabilités, y compris au sein de notre structure (bénévolat, organisation de fêtes de quartier, de sorties…).</p>
+                <p>Nous promouvons aussi l'égalité femmes-hommes et sensibilisons contre les violences faites aux femmes.</p>
+            </article>
+            <article class="card-box b-val reveal">
+                <h2>Nos valeurs</h2>
+                <div class="values"><span>Solidarité</span><span>Laïcité</span><span>Égalité</span><span>Vivre ensemble</span><span>Citoyenneté</span><span>Inclusion</span></div>
+            </article>
+        </div>
+        <aside class="news card-box reveal" aria-labelledby="newsTitle">
+            <h2 id="newsTitle"><i class="ti ti-bell-ringing" aria-hidden="true"></i> Actualités</h2>
+            <ul class="news-list" id="newsList">
+                <li class="skeleton" style="height:74px"></li>
+                <li class="skeleton" style="height:74px"></li>
+                <li class="skeleton" style="height:74px"></li>
+            </ul>
+        </aside>
+    </div>
+</main>
+
+<footer class="footer">
+  <div class="footer-grid">
+    <div>
+      <h2 class="footer-name">Espace Solidaire</h2>
+      <p class="footer-tagline">Association loi 1901 engagée pour la solidarité et le lien social à Saint-Denis.</p>
+      <div class="footer-socials">
+        <a href="https://www.facebook.com/people/Espace-Solidaire-Allende/100068177707776/" class="footer-social-btn" aria-label="Notre page Facebook (nouvel onglet)" target="_blank" rel="noopener"><i class="ti ti-brand-facebook" aria-hidden="true"></i></a>
+      </div>
+    </div>
+    <div>
+      <p class="footer-col-title">Contact</p>
+      <ul class="footer-contact-list">
+        <li><i class="ti ti-map-pin" aria-hidden="true"></i><span>2 Allée José Marti<br>93200 Saint-Denis, France</span></li>
+        <li><i class="ti ti-phone" aria-hidden="true"></i><span><a href="tel:0650861179">06.50.86.11.79</a><br><a href="tel:0615875191">06.15.87.51.91</a></span></li>
+        <li><i class="ti ti-mail" aria-hidden="true"></i><a href="mailto:espacesolidaireallende@gmail.com">espacesolidaireallende@gmail.com</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="footer-col-title">Le site</p>
+      <ul class="footer-links">
+        <li><a href="activites.html">Nos activités</a></li>
+        <li><a href="evenements.html">Agenda des évènements</a></li>
+        <li><a href="bibliotheques.html">Galeries photos</a></li>
+        <li><a href="nos_partenaires.html">Nos partenaires</a></li>
+      </ul>
+    </div>
+  </div>
+  <hr class="footer-divider">
+  <div class="footer-bottom">
+    <p class="footer-copy">© <span id="year">2026</span> Espace Solidaire — Association loi 1901. Tous droits réservés.</p>
+  </div>
+</footer>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/traduction.js"></script>
+</body>
+</html>
